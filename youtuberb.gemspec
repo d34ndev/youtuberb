@@ -29,4 +29,7 @@ Gem::Specification.new do |spec|
   spec.require_paths = ["lib"]
 
   spec.add_dependency "faraday", "~> 2.0"
+  # Temporary: ostruct is no longer a default gem in Ruby 4. Remove once
+  # YouTube::Object moves off OpenStruct to custom objects.
+  spec.add_dependency "ostruct"
 end
